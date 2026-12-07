@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CADEX_project/CADEX_project.vcxproj" Id="c5c8e0c9-9ac5-457f-ab9f-826f3473d86a" />
+</Solution>
